@@ -101,6 +101,20 @@ h3{font:700 1.45rem/1.2 var(--head);letter-spacing:-.01em}
 .mail{display:block;font:700 clamp(1.3rem,3.4vw,2.4rem) var(--head);letter-spacing:-.01em;word-break:break-all;margin-bottom:1.6rem;text-decoration-color:var(--amber);text-underline-offset:.3em;text-decoration-thickness:2px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1.6rem var(--pad);border-top:1px solid var(--line);color:var(--mute);font-size:.95rem}
 
+/* character sheets */
+.sheet{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start;margin-top:3rem}
+.sheet+.sheet{margin-top:4rem}
+.sheet figure{margin:0}
+.sheet a.shot{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000}
+.sheet img{display:block;width:100%;height:auto}
+.sheet figcaption{margin-top:.7rem;color:var(--mute);font-size:.95rem}
+.sheet h3{margin-bottom:.4rem}
+.sheet p{color:#d4dcdc}
+.sheet ul{list-style:none;margin-top:1rem;border-top:1px solid var(--line)}
+.sheet li{padding:.65rem 0;border-bottom:1px solid var(--line);font-size:1rem;color:var(--mute)}
+.sheet li b{color:var(--text);font-weight:500}
+.sheet .jump{display:inline-block;margin-top:1.2rem;font:600 1rem var(--head);color:var(--amber)}
+
 /* one entrance moment */
 @media (prefers-reduced-motion:no-preference){
   h1 span{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
@@ -112,7 +126,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;paddin
 }
 
 @media (max-width:900px){
-  .hero,.work-grid,.proc,.plans{grid-template-columns:1fr}
+  .hero,.work-grid,.proc,.plans,.sheet{grid-template-columns:1fr}
   .links a:not(.btn){display:none}
   .port{position:relative;right:auto;bottom:auto;width:46%;margin:1.5rem auto 0}
   .tag{position:static;display:block;margin-top:.8rem}
@@ -129,6 +143,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;paddin
   <a class="logo" href="#top"><i></i>ModelAlchemy</a>
   <div class="links">
     <a href="#work">Work</a>
+    <a href="#sheets">Sheets</a>
     <a href="#process">Process</a>
     <a href="#pricing">Pricing</a>
     <a class="btn solid" href="https://www.fiverr.com/modelalchemy/create-consistent-character-ai-videos-for-brand-ads-and-youtube-series" target="_blank" rel="noopener">Order on Fiverr</a>
@@ -182,6 +197,51 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;paddin
         <li><b>Pacing</b> and sound built for vertical feeds</li>
       </ul>
     </article>
+  </div>
+</section>
+
+<section id="sheets">
+  <h2>These are the sheets the videos above were built from.</h2>
+
+  <div class="sheet">
+    <figure>
+      <a class="shot" href="images/marlo-turnaround.webp" target="_blank" rel="noopener">
+        <img src="images/marlo-turnaround.webp" width="1600" height="900" loading="lazy" alt="Four-view turnaround sheet of Marlo, a rusty lantern-headed courier robot with a cracked glowing lens, red knit scarf, patched leather satchel and tank treads, holding a wax-sealed envelope">
+      </a>
+      <figcaption>Marlo, four-view turnaround sheet: front, both sides, back.</figcaption>
+    </figure>
+    <div>
+      <h3>Marlo</h3>
+      <p>Approved before animation. Every shot in the episode is generated against this sheet.</p>
+      <ul>
+        <li><b>Cracked lens</b> with the amber glow</li>
+        <li><b>Red knit scarf</b> with frayed ends</li>
+        <li><b>Patched leather satchel</b>, visible from the back</li>
+        <li><b>Tank treads</b> and rust pattern on the body</li>
+        <li><b>Wax-sealed envelope</b> he carries</li>
+      </ul>
+      <a class="jump" href="#top">Watch the episode and compare</a>
+    </div>
+  </div>
+
+  <div class="sheet">
+    <figure>
+      <a class="shot" href="images/otto-turnaround.webp" target="_blank" rel="noopener">
+        <img src="images/otto-turnaround.webp" width="1600" height="899" loading="lazy" alt="Four-view turnaround sheet of Otto, a 3D otter mascot in a yellow button-up jacket with an anchor patch on the sleeve, shown from the front, side, three-quarter and back">
+      </a>
+      <figcaption>Otto, four-view turnaround sheet: front, side, three-quarter, back.</figcaption>
+    </figure>
+    <div>
+      <h3>Otto</h3>
+      <p>The same sheet drives the kitchen, skatepark and rooftop shots of the Tidepool ad.</p>
+      <ul>
+        <li><b>Yellow canvas jacket</b> with four pockets and buttons</li>
+        <li><b>Anchor patch</b> on the sleeve</li>
+        <li><b>Cream chest fur</b> against the brown coat</li>
+        <li><b>Eye colour and whisker spread</b> in every angle</li>
+      </ul>
+      <a class="jump" href="#top">Watch the ad and compare</a>
+    </div>
   </div>
 </section>
 
